@@ -1,0 +1,1 @@
+Don't write one off demo.ts files. Instead focus on building scalable and modular tests that can be re-run and reused within our testing framework. 
